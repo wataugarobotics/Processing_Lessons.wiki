@@ -11,7 +11,7 @@ These are some basic shapes used for most projects, as well as some other useful
     line(x1, y1, x2, y2); 
 ```
 
-Control:
+## Control:
 ```processing
 
     if(condition){
@@ -28,7 +28,7 @@ Control:
     }
 ```
 
-General Syntax:
+## General Syntax:
 ____
 
 ```processing
@@ -55,4 +55,4 @@ line(1,3,5,7);
 ```
 
 
-Example:
+## Example:
